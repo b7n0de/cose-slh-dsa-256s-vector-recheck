@@ -1,0 +1,16 @@
+OK   sha2 public key from the seed equals the draft
+OK   sha2 signature verifies over ToBeSigned, empty context
+OK   sha2 deterministic re-signing gives the same bytes
+OK   sha2 last signature byte flipped, rejected
+OK   sha2 last ToBeSigned byte flipped, rejected
+OK   sha2 context of one zero byte instead of empty, rejected
+OK   sha2 bare payload "fake" instead of ToBeSigned, rejected
+OK   shake public key from the seed equals the draft
+OK   shake signature verifies over ToBeSigned, empty context
+OK   shake deterministic re-signing gives the same bytes
+OK   shake last signature byte flipped, rejected
+OK   shake last ToBeSigned byte flipped, rejected
+OK   shake context of one zero byte instead of empty, rejected
+OK   shake bare payload "fake" instead of ToBeSigned, rejected
+RESULT fips205 0.4.1: 0 failed
+rc=0

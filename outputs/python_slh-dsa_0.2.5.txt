@@ -1,0 +1,22 @@
+library slh-dsa 0.2.5
+python 3.10.12 | OpenSSL 3.0.2 15 Mar 2022
+slh-dsa holds sha256 = openssl_sha256, the same object as hashlib.sha256: True
+slh-dsa holds sha512 = openssl_sha512, the same object as hashlib.sha512: True
+slh-dsa holds shake_256 = openssl_shake_256, the same object as hashlib.shake_256: True
+OK   sha2 PK.root recomputed from SK.seed and PK.seed equals the draft
+OK   sha2 signature verifies over ToBeSigned, empty context
+OK   sha2 deterministic re-signing gives the same bytes
+OK   sha2 last signature byte flipped, rejected
+OK   sha2 last ToBeSigned byte flipped, rejected
+OK   sha2 context of one zero byte instead of empty, rejected
+OK   sha2 bare payload "fake" instead of ToBeSigned, rejected
+OK   shake PK.root recomputed from SK.seed and PK.seed equals the draft
+OK   shake signature verifies over ToBeSigned, empty context
+OK   shake deterministic re-signing gives the same bytes
+OK   shake last signature byte flipped, rejected
+OK   shake last ToBeSigned byte flipped, rejected
+OK   shake context of one zero byte instead of empty, rejected
+OK   shake bare payload "fake" instead of ToBeSigned, rejected
+hmac.digest calls that returned from OpenSSL: 1; calls of hashlib.new, which the pure-Python fallback would use: 0
+RESULT slh-dsa 0.2.5: 0 failed
+rc=0
